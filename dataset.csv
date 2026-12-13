@@ -1,0 +1,27 @@
+
+description,category
+"An employee received a suspicious email asking for a password",Phishing
+"A fake website tried to steal user login information",Phishing
+"A suspicious email contained a link to a fake bank page",Phishing
+"An attacker sent fraudulent messages to collect passwords",Phishing
+"A user received an email pretending to be from the company",Phishing
+"An unknown person accessed an employee account without permission",Unauthorized_Access
+"A hacker logged into the company server using stolen credentials",Unauthorized_Access
+"An employee accessed confidential files without authorization",Unauthorized_Access
+"An attacker entered the network using a stolen password",Unauthorized_Access
+"Someone accessed a private database without permission",Unauthorized_Access
+"A computer was infected by malicious software",Malware
+"A suspicious program installed a virus on the computer",Malware
+"Ransomware encrypted important company files",Malware
+"A trojan program damaged the computer system",Malware
+"An employee downloaded a malicious file containing spyware",Malware
+"Important company files were accidentally deleted",Data_Loss
+"A hard disk failure caused the loss of business data",Data_Loss
+"An employee lost a USB drive containing confidential information",Data_Loss
+"Company records disappeared after an accidental deletion",Data_Loss
+"A database backup was lost due to a system failure",Data_Loss
+"A server received too many requests and stopped responding",Denial_of_Service
+"An attacker flooded the website with excessive traffic",Denial_of_Service
+"The company website became unavailable after a network attack",Denial_of_Service
+"Thousands of fake requests overloaded the company server",Denial_of_Service
+"A network attack prevented users from accessing the online service",Denial_of_Service
